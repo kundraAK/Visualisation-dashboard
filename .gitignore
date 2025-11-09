@@ -32,3 +32,10 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
+# zip files
+*.zip
+
+# IDE
+.vscode/
+.idea/
+
